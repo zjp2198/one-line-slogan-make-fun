@@ -30,6 +30,7 @@ Final line: 30 characters, 5 words, one line — inside the gate.
 
 import os
 
+# Gate: entry.txt must be UTF-8, 1-140 characters, one line, not only whitespace.
 ENTRY = "make.fun: agents in, USDC out."
 
 
